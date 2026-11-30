@@ -1,0 +1,6 @@
+.masters-week06 .m06-v3-down { color:#294e87; text-align:center; font-size:23px; font-weight:600; }
+.masters-week06 .m06-v3-compact-stack { gap:6px; }
+.masters-week06 .m06-v3-eta-full .m06-rail { border-top-color:#3274c8; }
+.masters-week06 .m06-v3-eta-small .m06-rail { border-top-color:#8864bf; }
+.masters-week06 .m06-v3-color-full,.masters-week06 .m06-v3-eta-full .m06-rail > strong { color:#1b58a1; }
+.masters-week06 .m06-v3-color-small,.masters-week06 .m06-v3-eta-small .m06-rail > strong { color:#674397; }

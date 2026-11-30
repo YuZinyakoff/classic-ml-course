@@ -1,0 +1,59 @@
+.slidev-layout.masters-week06.masters-week06 { padding:20px 64px 53px; background:#fff; }
+.masters-week06 .m06-cover h1 { font-size:60px; line-height:1.12; max-width:1060px; }
+.masters-week06 .m06-body { gap:16px; margin-top:18px; }
+.masters-week06 .m06-body > * { flex-shrink:0; min-width:0; }
+.masters-week06 .m06-copy { font-size:26px; line-height:1.30; }
+.masters-week06 .m06-context { font-size:23px; line-height:1.32; color:#354c65; }
+.masters-week06 .m06-result { border-left:4px solid #2864dc; background:#edf4fe; padding:12px 16px; font-size:24px; line-height:1.29; }
+.masters-week06 .m06-question { color:#244e8b; border-top:2px solid #a7bee3; padding-top:9px; font-size:26px; font-weight:620; }
+.masters-week06 .m06-grid { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:24px; align-items:center; }
+.masters-week06 .m06-split { grid-template-columns:minmax(0,1.81fr) minmax(0,1fr); }
+.masters-week06 .m06-formula-side { grid-template-columns:minmax(0,1.15fr) minmax(0,1fr); }
+.masters-week06 .m06-stack { display:grid; gap:12px; min-width:0; }
+.masters-week06 .m06-rail { border-top:2px solid #a7bee3; padding:11px 0 0; min-width:0; }
+.masters-week06 .m06-rail > strong { display:block; margin-bottom:6px; color:#244e8b; font-size:24px; }
+.masters-week06 .m06-flow { display:flex; align-items:center; gap:14px; }
+.masters-week06 .m06-flow > div { background:#edf4fe; border:1px solid #bfd1eb; border-radius:4px; padding:13px; text-align:center; flex:1; font-size:24px; line-height:1.25; min-width:0; }
+.masters-week06 .m06-flow > b { flex:none; color:#2864b4; }
+.masters-week06 .m06-figure { margin:0; min-width:0; text-align:center; }
+.masters-week06 .m06-figure img { display:block; width:100%; height:var(--m06-height,410px); object-fit:contain; margin:0 auto; }
+.masters-week06 .m06-full { width:min(100%, 1030px); align-self:center; }
+.masters-week06 .m06-focal { position:relative; display:inline-block; vertical-align:top; }
+.masters-week06 .m06-focal img { width:auto; height:auto; max-height:var(--m06-height,410px); max-width:100%; }
+.masters-week06 .m06-mark { position:absolute; pointer-events:none; border:3px solid #2766c1; border-radius:3px; }
+.masters-week06 .m06-mark-line { position:absolute; border-left:3px dashed #2766c1; pointer-events:none; }
+.masters-week06 .m06-figure figcaption { font-size:22px; color:#354c65; line-height:1.26; margin-top:5px; }
+.masters-week06 .m06-table { border-collapse:collapse; width:100%; table-layout:auto; margin:0; font-size:25px; line-height:1.18; }
+.masters-week06 .m06-table td,.masters-week06 .m06-table th { border-bottom:1px solid #cddbec; padding:10px 14px; text-align:center; }
+.masters-week06 .m06-table th { background:#eef4fb; color:#244e8b; font-weight:650; }
+.masters-week06 .m06-table td:first-child,.masters-week06 .m06-table th:first-child { text-align:left; }
+.masters-week06 .m06-table .m06-key { color:#164d9b; font-weight:700; background:#eaf2ff; }
+.masters-week06 .m06-table.m06-compare td,.masters-week06 .m06-table.m06-compare th { text-align:left; padding:8px 12px; font-size:23px; }
+.masters-week06 .m06-body .deck-math { font-size:29px; }
+.masters-week06 .m06-body .m06-inline { display:inline; font-size:1em; }
+.masters-week06 .m06-body .m06-large { font-size:34px; }
+.masters-week06 .m06-body .m06-box { padding:14px 16px; background:#edf4fe; border-left:4px solid #2864dc; }
+.masters-week06 .m06-body .katex-display { margin:.12em 0; }
+.masters-week06 .m06-body code { font-size:.88em; white-space:nowrap; }
+.masters-week06 .m06-states { display:grid; }
+.masters-week06 .m06-states > div { grid-area:1/1; min-width:0; }
+.masters-week06 .m06-tight { gap:9px; }
+.masters-week06 .m06-wide-left { grid-template-columns:minmax(0,2.23fr) minmax(0,1fr); }
+.masters-week06 .m06-wide-fig { width:min(100%,1117px); align-self:center; }
+.masters-week06 .m06-panels,.masters-week06 .m06-coords { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px; }
+.masters-week06 .m06-coords { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.masters-week06 .m06-top { align-items:start; }
+.masters-week06 .m06-diagram { display:block; width:100%; max-height:420px; margin:0 auto; color:#172c48; }
+.masters-week06 .m06-diagram text { fill:currentColor; font:23px "Segoe UI",Arial,sans-serif; text-anchor:middle; }
+.masters-week06 .m06-diagram .m06-diagram-bold { font-weight:650; }
+.masters-week06 .m06-diagram .m06-diagram-alt { fill:#314f70; font-size:21px; }
+.masters-week06 .m06-edge { fill:none; stroke:#6082ae; stroke-width:2.5px; }
+.masters-week06 .m06-root,.masters-week06 .m06-arrow { fill:#2864b4; }
+.masters-week06 .m06-dot { fill:#b65724; }
+.masters-week06 .m06-node { fill:#f0f5fd; stroke:#9ebadd; stroke-width:1.6px; }
+.masters-week06 .m06-node-accent { fill:#e6f4ef; stroke:#5a978d; stroke-width:1.6px; }
+.masters-week06 .m06-dash { stroke-dasharray:6 5; }
+.masters-week06 .m06-diagram-compact { max-height:155px; }
+.masters-week06 .m06-diagram-branches { height:285px; }
+.masters-week06 .m06-rf-recap .m06-diagram-branches { height:265px; }
+.masters-week06 .m06-diagram-tree { height:300px; }

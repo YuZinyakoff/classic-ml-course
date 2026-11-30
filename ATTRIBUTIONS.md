@@ -293,3 +293,18 @@
   Ноутбук обращается к датасету через `fetch_california_housing` из
   scikit-learn; архив, таблица и локальный кэш не распространяются.
   См. [источник, преобразования и запуск](bachelors/2026/week-11/seminar/DATA_SOURCE.md).
+
+## Магистратура. Неделя 6 — ансамбли моделей
+
+- [Презентация](presentation/decks/masters-2026-week-06.md) и
+  [ноутбук семинара](masters/2026/week-06/seminar/seminar.ipynb) — авторские
+  материалы курса. Презентация переиспользует иллюстрации бакалаврской недели 11
+  и схему сложности из недели 1. Остальные графики построены на синтетических
+  данных и учебных примерах. [Лицензия DejaVu Sans](presentation/decks/public/assets/masters-week06/LICENSE_DEJAVU.txt)
+  распространяется на контуры символов в SVG.
+- **California Housing:** R. Kelley Pace, Ronald Barry (1997),
+  *Sparse Spatial Autoregressions*. Данные переписи США 1990 года,
+  [исходная таблица StatLib](https://lib.stat.cmu.edu/datasets/houses.zip).
+  Ноутбук загружает данные через
+  [`fetch_california_housing` из scikit-learn](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.fetch_california_housing.html).
+  Исходный архив и кэш не распространяются.
