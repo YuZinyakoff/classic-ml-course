@@ -308,3 +308,15 @@
   Ноутбук загружает данные через
   [`fetch_california_housing` из scikit-learn](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.fetch_california_housing.html).
   Исходный архив и кэш не распространяются.
+
+## Градиентный бустинг — Week 12
+
+- [Текст лекции](bachelors/2026/week-12/lecture/chapter.md), [презентация](presentation/decks/week-12.md),
+  рисунки и [ноутбук](bachelors/2026/week-12/seminar/seminar.ipynb) — авторские материалы
+  курса. Учебные графики построены собственным кодом; внешние иллюстрации
+  не копировались. Для контуров символов в SVG см. [лицензию DejaVu Sans](presentation/decks/public/assets/week-12/LICENSE_DEJAVU.txt).
+- **California Housing:** R. Kelley Pace, Ronald Barry (1997),
+  *Sparse Spatial Autoregressions*; данные переписи США 1990 года,
+  [StatLib](https://lib.stat.cmu.edu/datasets/houses.zip).
+  Загрузка через scikit-learn; [источник и инструкция](bachelors/2026/week-12/seminar/DATA_SOURCE.md).
+  Исходный архив, таблица и кэш не распространяются.

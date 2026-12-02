@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="251" viewBox="0 0 1120 251">
+<desc>Editable source SHA-256: 237abcbe35c8b6aa1f064979d16e19ac09becef5fc545a64932afb90f750d66f</desc>
+<g font-family="Segoe UI, Arial, sans-serif">
+<path d="M 275.0 111 V 137.0 H 141.0 V 159" fill="none" stroke="#7994b5" stroke-width="2.6"/>
+<path d="M 136.0 154 H 146.0 L 141.0 163 Z" fill="#7994b5"/>
+<text x="208.0" y="130.0" text-anchor="middle" fill="#435d7c" font-size="21">Левый</text>
+<path d="M 275.0 111 V 137.0 H 409.0 V 159" fill="none" stroke="#7994b5" stroke-width="2.6"/>
+<path d="M 404.0 154 H 414.0 L 409.0 163 Z" fill="#7994b5"/>
+<text x="342.0" y="130.0" text-anchor="middle" fill="#435d7c" font-size="21">Правый</text>
+<path d="M 845.0 111 V 137.0 H 711.0 V 159" fill="none" stroke="#7994b5" stroke-width="2.6"/>
+<path d="M 706.0 154 H 716.0 L 711.0 163 Z" fill="#7994b5"/>
+<text x="778.0" y="130.0" text-anchor="middle" fill="#435d7c" font-size="21">Левый</text>
+<path d="M 845.0 111 V 137.0 H 979.0 V 159" fill="none" stroke="#7994b5" stroke-width="2.6"/>
+<path d="M 974.0 154 H 984.0 L 979.0 163 Z" fill="#7994b5"/>
+<text x="912.0" y="130.0" text-anchor="middle" fill="#435d7c" font-size="21">Правый</text>
+<text x="275.0" y="28.0" text-anchor="middle" fill="#204d95" font-size="26" font-weight="650">До уточнения</text>
+<rect x="120" y="56" width="310" height="55" rx="7" fill="#f5f7fb" stroke="#b5c5d6" stroke-width="2"/>
+<text x="275.0" y="91.5" text-anchor="middle" fill="#34445b" font-size="25" font-weight="650">То же разбиение</text>
+<rect x="20" y="163" width="242" height="73" rx="7" fill="#edf4ff" stroke="#84aada" stroke-width="2"/>
+<text x="141.0" y="207.5" text-anchor="middle" fill="#204d95" font-size="25" font-weight="650">−1/6</text>
+<rect x="288" y="163" width="242" height="73" rx="7" fill="#edf4ff" stroke="#84aada" stroke-width="2"/>
+<text x="409.0" y="207.5" text-anchor="middle" fill="#204d95" font-size="25" font-weight="650">+1/6</text>
+<text x="845.0" y="28.0" text-anchor="middle" fill="#204d95" font-size="26" font-weight="650">После уточнения</text>
+<rect x="690" y="56" width="310" height="55" rx="7" fill="#f5f7fb" stroke="#b5c5d6" stroke-width="2"/>
+<text x="845.0" y="91.5" text-anchor="middle" fill="#34445b" font-size="25" font-weight="650">То же разбиение</text>
+<rect x="590" y="163" width="242" height="73" rx="7" fill="#e8f5f0" stroke="#7cae9c" stroke-width="2"/>
+<text x="711.0" y="207.5" text-anchor="middle" fill="#126552" font-size="25" font-weight="650">−log 2</text>
+<rect x="858" y="163" width="242" height="73" rx="7" fill="#e8f5f0" stroke="#7cae9c" stroke-width="2"/>
+<text x="979.0" y="207.5" text-anchor="middle" fill="#126552" font-size="25" font-weight="650">+log 2</text>
+</g></svg>

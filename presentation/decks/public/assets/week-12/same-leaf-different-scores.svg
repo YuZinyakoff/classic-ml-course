@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1152" height="290" viewBox="0 0 1152 290">
+<desc>Editable source SHA-256: 88c0d7b17032238c8739ec01401a175f24c8b6d948e87a3fdc7854c4f5656fcb</desc>
+<g font-family="Segoe UI, Arial, sans-serif">
+<path d="M 276.0 104 V 139.0 H 133.0 V 170" fill="none" stroke="#7994b5" stroke-width="2.6"/>
+<path d="M 128.0 165 H 138.0 L 133.0 174 Z" fill="#7994b5"/>
+<path d="M 276.0 104 V 139.0 H 415.0 V 170" fill="none" stroke="#7994b5" stroke-width="2.6"/>
+<path d="M 410.0 165 H 420.0 L 415.0 174 Z" fill="#7994b5"/>
+<path d="M 876.0 104 V 139.0 H 733.0 V 170" fill="none" stroke="#7994b5" stroke-width="2.6"/>
+<path d="M 728.0 165 H 738.0 L 733.0 174 Z" fill="#7994b5"/>
+<path d="M 876.0 104 V 139.0 H 1014.0 V 170" fill="none" stroke="#7994b5" stroke-width="2.6"/>
+<path d="M 1009.0 165 H 1019.0 L 1014.0 174 Z" fill="#7994b5"/>
+<text x="276.0" y="27.0" text-anchor="middle" fill="#244e8b" font-size="28" font-weight="650">Первое дерево</text>
+<text x="876.0" y="27.0" text-anchor="middle" fill="#244e8b" font-size="28" font-weight="650">Второе дерево</text>
+<rect x="102" y="52" width="348" height="52" rx="7" fill="#f2f5fa" stroke="#a8b8ce" stroke-width="2"/>
+<text x="276.0" y="86.0" text-anchor="middle" fill="#263747" font-size="25" font-weight="650">Разбиение первого дерева</text>
+<rect x="702" y="52" width="348" height="52" rx="7" fill="#f2f5fa" stroke="#a8b8ce" stroke-width="2"/>
+<text x="876.0" y="86.0" text-anchor="middle" fill="#263747" font-size="25" font-weight="650">Условное новое разбиение</text>
+<rect x="4" y="174" width="258" height="108" rx="7" fill="#eaf2ff" stroke="#8dadd9" stroke-width="2"/>
+<text x="133.0" y="207.0" text-anchor="middle" fill="#244e8b" font-size="24" font-weight="450">Score −log 2</text>
+<text x="133.0" y="236.0" text-anchor="middle" fill="#244e8b" font-size="24" font-weight="450">Метки 0, 0, 1</text>
+<text x="133.0" y="265.0" text-anchor="middle" fill="#244e8b" font-size="24" font-weight="650">A, B и объект 3</text>
+<rect x="280" y="174" width="270" height="108" rx="7" fill="#fff1e0" stroke="#d79e63" stroke-width="2"/>
+<text x="415.0" y="207.0" text-anchor="middle" fill="#84441b" font-size="24" font-weight="450">Score +log 2</text>
+<text x="415.0" y="236.0" text-anchor="middle" fill="#84441b" font-size="24" font-weight="450">Метки 0, 1, 1</text>
+<text x="415.0" y="265.0" text-anchor="middle" fill="#84441b" font-size="24" font-weight="650">C и объекты 5, 6</text>
+<rect x="604" y="174" width="258" height="108" rx="7" fill="#e6f4ee" stroke="#76af96" stroke-width="2"/>
+<text x="733.0" y="221.5" text-anchor="middle" fill="#195c4b" font-size="26" font-weight="450">Один общий лист</text>
+<text x="733.0" y="250.5" text-anchor="middle" fill="#195c4b" font-size="26" font-weight="650">A, B, C</text>
+<rect x="880" y="174" width="268" height="108" rx="7" fill="#f2f5fa" stroke="#a8b8ce" stroke-width="2"/>
+<text x="1014.0" y="221.5" text-anchor="middle" fill="#47556a" font-size="24" font-weight="450">Другой лист</text>
+<text x="1014.0" y="250.5" text-anchor="middle" fill="#47556a" font-size="24" font-weight="650">Объекты 3, 5, 6</text>
+</g></svg>

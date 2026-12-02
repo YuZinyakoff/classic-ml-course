@@ -1,0 +1,33 @@
+.week12 .w12-body { gap: 15px; }
+.week12 .w12-body .w12-tight { gap: 10px; }
+.week12 .w12-intro { font-size: 30px; }
+.week12 .w12-figure img { display: block; width: 100%; height: auto; max-height: var(--fig-h); margin: auto; object-fit: contain; }
+.week12 .w12-figure { margin: 0; min-width: 0; }
+.week12 .w12-figure.w12-wide img { width: 100%; object-fit: contain; }
+.week12 .w12-tbl th, .week12 .w12-tbl td { padding: 7px 12px; }
+.week12 .w12-tbl th:not(:first-child), .week12 .w12-tbl td:not(:first-child) { text-align: center; }
+.week12 .w12-tbl .w12-mark { background: #e7efff; color: #204d95; font-weight: 650; }
+.week12 .w12-steps { grid-template-columns: repeat(auto-fit,minmax(210px,1fr)); display: grid; gap: 18px; }
+.week12 .w12-steps > div { background: #f0f5fd; border: 1px solid #a9bedf; border-left: 4px solid #5b86ce; border-radius: 4px; padding: 13px 15px; }
+.week12 .w12-step-no { color: #245dcd; font-weight: 680; display: block; margin-bottom: 6px; }
+.week12 .w12-code { background: #f0f5fb; border-left: 4px solid #2864dc; border-radius: 3px; margin: 0; padding: 14px 22px; white-space: pre; font: 22px/1.30 Consolas, monospace; }
+.week12 .w12-code span { color: #435d7c; }
+.week12 .w12-loop { border-top: 2px solid #a9bedf; color: #244e8b; text-align: center; padding-top: 8px; }
+.week12 .w12-caption { text-align: center; }
+.week12 .w12-wide-table td:nth-child(2) { text-align: left; }
+.week12 .w12-tbl .w12-accent { background: #fff1e0; color: #84441b; font-weight: 650; }
+.week12 .w12-tbl-tight th, .week12 .w12-tbl-tight td { padding-block: 5px; }
+.week12 .w12-plot-focus { grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); }
+.week12 .w12-multiclass { gap: 42px; }
+.week12 .w12-comparison { table-layout: fixed; }
+.week12 .w12-comparison th:first-child { width: 18%; }
+.week12 .w12-comparison th:nth-child(2) { width: 37%; }
+.week12 .w12-comparison th:not(:first-child), .week12 .w12-comparison td { text-align: left; }
+.week12 .w12-objectives { gap: 42px; }
+.week12 .w12-objectives .katex-display { margin: .18em 0; }
+.week12 .w12-body.w12-objectives-screen { gap: 10px; }
+.week12 .w12-leaf-opt .w11-flow > div { padding-top: 8px; }
+.week12 .w12-rate-table th:first-child { width: 28%; }
+.week12 .w11-question.w12-target-question { font-size: 24px; }
+.week12 .w12-fixed-leaf .katex-display { margin: .25em 0; }
+.week12 .w12-body.w12-review-compact { gap: 9px; }

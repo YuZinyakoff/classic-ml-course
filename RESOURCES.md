@@ -79,6 +79,8 @@
 - scikit-learn MOOC: [Bagging](https://inria.github.io/scikit-learn-mooc/python_scripts/ensemble_bagging.html)
   и [Random Forest](https://inria.github.io/scikit-learn-mooc/python_scripts/ensemble_random_forest.html)
   — практические эксперименты с параметрами ансамблей деревьев.
+- [scikit-learn MOOC: Gradient-boosting decision tree](https://inria.github.io/scikit-learn-mooc/python_scripts/ensemble_gradient_boosting.html)
+  — визуальное объяснение обучения на остатках и сравнение ансамблей; дополнение к неделе 12.
 
 ## Если хочется пройти ещё один полноценный курс
 

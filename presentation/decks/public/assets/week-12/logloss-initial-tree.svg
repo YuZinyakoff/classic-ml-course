@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="260" viewBox="0 0 1120 260">
+<desc>Editable source SHA-256: 237abcbe35c8b6aa1f064979d16e19ac09becef5fc545a64932afb90f750d66f</desc>
+<g font-family="Segoe UI, Arial, sans-serif">
+<path d="M 560.0 68 V 101.5 H 295.0 V 131" fill="none" stroke="#7994b5" stroke-width="2.6"/>
+<path d="M 290.0 126 H 300.0 L 295.0 135 Z" fill="#7994b5"/>
+<text x="427.5" y="94.5" text-anchor="middle" fill="#435d7c" font-size="21">Левый лист</text>
+<path d="M 560.0 68 V 101.5 H 825.0 V 131" fill="none" stroke="#7994b5" stroke-width="2.6"/>
+<path d="M 820.0 126 H 830.0 L 825.0 135 Z" fill="#7994b5"/>
+<text x="692.5" y="94.5" text-anchor="middle" fill="#435d7c" font-size="21">Правый лист</text>
+<rect x="390" y="10" width="340" height="58" rx="7" fill="#f5f7fb" stroke="#b5c5d6" stroke-width="2"/>
+<text x="560.0" y="47.0" text-anchor="middle" fill="#34445b" font-size="25" font-weight="650">Условное разбиение</text>
+<rect x="60" y="135" width="470" height="113" rx="7" fill="#edf4ff" stroke="#84aada" stroke-width="2"/>
+<text x="295.0" y="170.5" text-anchor="middle" fill="#204d95" font-size="25" font-weight="450">Метки: 0, 0, 1</text>
+<text x="295.0" y="199.5" text-anchor="middle" fill="#204d95" font-size="25" font-weight="450">Псевдоостатки: −0,5; −0,5; +0,5</text>
+<text x="295.0" y="228.5" text-anchor="middle" fill="#204d95" font-size="25" font-weight="650">Среднее: −1/6</text>
+<rect x="590" y="135" width="470" height="113" rx="7" fill="#edf4ff" stroke="#84aada" stroke-width="2"/>
+<text x="825.0" y="170.5" text-anchor="middle" fill="#204d95" font-size="25" font-weight="450">Метки: 0, 1, 1</text>
+<text x="825.0" y="199.5" text-anchor="middle" fill="#204d95" font-size="25" font-weight="450">Псевдоостатки: −0,5; +0,5; +0,5</text>
+<text x="825.0" y="228.5" text-anchor="middle" fill="#204d95" font-size="25" font-weight="650">Среднее: +1/6</text>
+</g></svg>
